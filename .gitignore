@@ -1,0 +1,33 @@
+# Flutter / Dart
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Flutter generated metadata
+.metadata
+
+# Android generated files
+**/android/.gradle/
+**/android/app/build/
+**/android/local.properties
+
+# iOS generated files
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+
+# macOS generated files
+**/macos/Flutter/ephemeral/
+
+# Linux generated files
+**/linux/flutter/ephemeral/
+
+# Windows generated files
+**/windows/flutter/ephemeral/
